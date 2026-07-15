@@ -4,7 +4,7 @@
 #define RP2350_USB_C  1
 #define RP2350_USB_CM 0
 
-#ifdef RP2350_USB_C
+#if RP2350_USB_C
 typedef enum {
   PIO_USB_PINOUT_DPDM = 0,  // DM = DP+1
   PIO_USB_PINOUT_DMDP,      // DM = DP-1
